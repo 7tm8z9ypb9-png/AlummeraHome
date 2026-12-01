@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AlummeraHome</title>
+
+<title>A’lummera Home</title>
 
 <style>
 * {
@@ -13,83 +14,124 @@
 body {
   margin: 0;
   min-height: 100vh;
-  background: linear-gradient(135deg, #f5eee7, #e8d9cb);
-  font-family: Arial, sans-serif;
+  background: #29382B;
+  color: #171713;
+  font-family: Georgia, serif;
+  font-style: italic;
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 25px;
-  color: #493b32;
+  padding: 30px 18px;
 }
 
 .card {
   width: 100%;
-  max-width: 400px;
-  background: #fffaf5;
-  padding: 35px 25px;
-  border-radius: 25px;
+  max-width: 520px;
+  background: #E8DCCB;
+  padding: 45px 32px;
+  border-radius: 12px;
   text-align: center;
-  box-shadow: 0 10px 40px #806b5725;
-}
-
-.logo {
-  font-size: 45px;
 }
 
 h1 {
-  font-size: 27px;
-  letter-spacing: 2px;
+  font-size: clamp(29px, 7vw, 43px);
+  font-weight: normal;
+  white-space: nowrap;
+  margin: 0 0 18px;
 }
 
-p {
-  color: #907d70;
-  margin-bottom: 30px;
+.subtitle {
+  font-size: 19px;
+  margin-bottom: 42px;
 }
 
 a {
   display: block;
-  padding: 17px;
-  margin: 13px 0;
-  background: #e9d8c8;
-  color: #493b32;
+  background: #F4EDE2;
+  color: #171713;
+  padding: 19px;
+  margin: 14px 0;
+  border-radius: 8px;
   text-decoration: none;
-  border-radius: 14px;
-  font-weight: bold;
-  transition: .2s;
+  font-size: 21px;
+  font-style: italic;
+  transition: background .25s, transform .25s;
 }
 
 a:hover {
-  background: #d7bda8;
-  transform: translateY(-3px);
+  background: #D8C8B5;
+  transform: translateY(-2px);
 }
 
-footer {
-  margin-top: 25px;
-  font-size: 12px;
-  color: #a89586;
+.footer {
+  margin-top: 35px;
+  padding-top: 22px;
+  border-top: 1px solid #A99C8A;
+  font-size: 17px;
+}
+
+@media (max-width: 380px) {
+  .card {
+    padding: 35px 20px;
+  }
+
+  h1 {
+    font-size: 27px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
 }
 </style>
 </head>
 
 <body>
+
 <div class="card">
 
-  <div class="logo">🏡</div>
+  <h1>A’lummera Home</h1>
 
-  <h1>AlummeraHome</h1>
+  <div class="subtitle">
+    Декор • Мебель • Украшения
+  </div>
 
-  <p>Добро пожаловать в наш магазин ✨</p>
+  <a href="https://www.instagram.com/alummerahome/"
+     target="_blank" rel="noopener noreferrer">
+    Instagram
+  </a>
 
-  <a href="https://instagram.com/" target="_blank">📸 Instagram</a>
+  <a href="https://t.me/LymeraHome"
+     target="_blank" rel="noopener noreferrer">
+    Telegram
+  </a>
 
-  <a href="https://t.me/" target="_blank">✈️ Telegram</a>
+  <a href="https://www.tiktok.com/@lumera.home.interior"
+     target="_blank" rel="noopener noreferrer">
+    TikTok
+  </a>
 
-  <a href="https://tiktok.com/" target="_blank">🎵 TikTok</a>
+  <a href="https://pin.it/3djJ1aItp"
+     target="_blank" rel="noopener noreferrer">
+    Pinterest
+  </a>
 
-  <a href="https://wa.me/" target="_blank">💬 WhatsApp</a>
+  <a href="https://vk.ru/id200009747788"
+     target="_blank" rel="noopener noreferrer">
+    VK
+  </a>
 
-  <footer>AlummeraHome © 2026</footer>
+  <a href="https://wa.me/79236471777"
+     target="_blank" rel="noopener noreferrer">
+    WhatsApp
+  </a>
+
+  <div class="footer">
+    Уют в каждой детали
+  </div>
 
 </div>
+
 </body>
 </html>
+
